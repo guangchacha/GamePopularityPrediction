@@ -68,5 +68,5 @@ pip install -r requirements.txt
 ## 说明  
 - 情绪特征依赖 VADER；当前仓库假定 `processed/sent_weekly_features.csv` 已生成。  
 - 所有脚本默认特征组为 `full_no_topic`，消融组见 `run_ablation.py` / `run_decline_ablation.py`。
-- 因数据文件过大无法全部上传，请在https://huggingface.co/datasets/wqzerrrr/GamePopularityPrediction查看剩余原始数据或结果数据
-- 
+- 因数据文件过大无法全部上传，请在https://huggingface.co/datasets/wqzerrrr/GamePopularityPredictiondataset查看剩余原始数据或结果数据
+
