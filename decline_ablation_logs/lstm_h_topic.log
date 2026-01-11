@@ -1,0 +1,90 @@
+加载数据...
+构建窗口与标签...
+feature_group=h_topic, feature_dim=12
+samples: train=157882, val=54277, test=58657
+特征标准化...
+epoch 1 step 200/617 loss=0.9614
+epoch 1 step 400/617 loss=0.8595
+epoch 1 step 600/617 loss=0.9578
+epoch 1: train_loss=0.9864 val_loss=0.8560 val_f1=0.4493 val_auc=0.7950
+epoch 2 step 200/617 loss=1.0207
+epoch 2 step 400/617 loss=0.8170
+epoch 2 step 600/617 loss=0.9054
+epoch 2: train_loss=0.9281 val_loss=0.8405 val_f1=0.4531 val_auc=0.7952
+epoch 3 step 200/617 loss=0.8275
+epoch 3 step 400/617 loss=0.8814
+epoch 3 step 600/617 loss=0.8599
+epoch 3: train_loss=0.9064 val_loss=0.8189 val_f1=0.4547 val_auc=0.8013
+epoch 4 step 200/617 loss=0.9007
+epoch 4 step 400/617 loss=0.9149
+epoch 4 step 600/617 loss=0.8668
+epoch 4: train_loss=0.8941 val_loss=0.7992 val_f1=0.4550 val_auc=0.8139
+epoch 5 step 200/617 loss=0.9080
+epoch 5 step 400/617 loss=0.8340
+epoch 5 step 600/617 loss=0.7988
+epoch 5: train_loss=0.8871 val_loss=0.7904 val_f1=0.4720 val_auc=0.8177
+epoch 6 step 200/617 loss=0.8503
+epoch 6 step 400/617 loss=0.9389
+epoch 6 step 600/617 loss=0.8734
+epoch 6: train_loss=0.8785 val_loss=0.7930 val_f1=0.4662 val_auc=0.8141
+epoch 7 step 200/617 loss=0.8562
+epoch 7 step 400/617 loss=0.7719
+epoch 7 step 600/617 loss=0.8991
+epoch 7: train_loss=0.8699 val_loss=0.7916 val_f1=0.4649 val_auc=0.8160
+epoch 8 step 200/617 loss=0.7828
+epoch 8 step 400/617 loss=0.8686
+epoch 8 step 600/617 loss=0.9716
+epoch 8: train_loss=0.8590 val_loss=0.8026 val_f1=0.4529 val_auc=0.8084
+epoch 9 step 200/617 loss=0.8125
+epoch 9 step 400/617 loss=0.8223
+epoch 9 step 600/617 loss=0.8056
+epoch 9: train_loss=0.8490 val_loss=0.8012 val_f1=0.4587 val_auc=0.8104
+epoch 10 step 200/617 loss=0.9368
+epoch 10 step 400/617 loss=0.9060
+epoch 10 step 600/617 loss=0.8136
+epoch 10: train_loss=0.8358 val_loss=0.8134 val_f1=0.4536 val_auc=0.8071
+epoch 11 step 200/617 loss=0.8046
+epoch 11 step 400/617 loss=0.7712
+epoch 11 step 600/617 loss=0.8944
+epoch 11: train_loss=0.8198 val_loss=0.8330 val_f1=0.4617 val_auc=0.8066
+epoch 12 step 200/617 loss=0.7715
+epoch 12 step 400/617 loss=0.8095
+epoch 12 step 600/617 loss=0.7910
+epoch 12: train_loss=0.7987 val_loss=0.8539 val_f1=0.4601 val_auc=0.8036
+epoch 13 step 200/617 loss=0.8443
+epoch 13 step 400/617 loss=0.8430
+epoch 13 step 600/617 loss=0.8038
+epoch 13: train_loss=0.7778 val_loss=0.8521 val_f1=0.4583 val_auc=0.8033
+epoch 14 step 200/617 loss=0.6837
+epoch 14 step 400/617 loss=0.9566
+epoch 14 step 600/617 loss=0.5771
+epoch 14: train_loss=0.7531 val_loss=0.9242 val_f1=0.4515 val_auc=0.7943
+epoch 15 step 200/617 loss=0.6837
+epoch 15 step 400/617 loss=0.8860
+epoch 15 step 600/617 loss=0.6665
+epoch 15: train_loss=0.7268 val_loss=0.9364 val_f1=0.4506 val_auc=0.7906
+epoch 16 step 200/617 loss=0.7494
+epoch 16 step 400/617 loss=0.7498
+epoch 16 step 600/617 loss=0.6287
+epoch 16: train_loss=0.6961 val_loss=1.0057 val_f1=0.4447 val_auc=0.7864
+epoch 17 step 200/617 loss=0.6478
+epoch 17 step 400/617 loss=0.6101
+epoch 17 step 600/617 loss=0.6153
+epoch 17: train_loss=0.6667 val_loss=1.0147 val_f1=0.4475 val_auc=0.7865
+epoch 18 step 200/617 loss=0.6709
+epoch 18 step 400/617 loss=0.6656
+epoch 18 step 600/617 loss=0.5626
+epoch 18: train_loss=0.6311 val_loss=1.0929 val_f1=0.4450 val_auc=0.7856
+epoch 19 step 200/617 loss=0.5825
+epoch 19 step 400/617 loss=0.5858
+epoch 19 step 600/617 loss=0.6335
+epoch 19: train_loss=0.6026 val_loss=1.1595 val_f1=0.4367 val_auc=0.7774
+epoch 20 step 200/617 loss=0.5805
+epoch 20 step 400/617 loss=0.5558
+epoch 20 step 600/617 loss=0.4667
+epoch 20: train_loss=0.5677 val_loss=1.2193 val_f1=0.4396 val_auc=0.7792
+test: loss=1.2579 acc=0.7598 prec=0.3610 rec=0.5772 f1=0.4442 auc=0.7904
+output: processed\decline_predictions_lstm_h_topic.csv
+output: processed\decline_warn_app_ids_lstm_h_topic.csv
+elapsed: 1.4 min
+
