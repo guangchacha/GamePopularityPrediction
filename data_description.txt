@@ -1,0 +1,45 @@
+数据集说明（processed 目录）
+--------------------------------
+
+1) games_meta_clean.csv
+   - 清洗后的游戏元数据（按 app_id），包含价格、是否免费/EA、语言数、类型 One-Hot 等。
+   - 来源：games.json 解析与清洗。
+
+2) games_meta_filtered.csv
+   - 筛选后保留的游戏元数据子集（基于评论数/跨度/周数过滤）。
+   - 与 keep_app_ids 对齐，用于建模。
+
+3) reviews_weekly_agg.csv
+   - 按“游戏-周”聚合的评论统计：review_count、positive_ratio、avg_playtime、avg_helpful 等。
+   - 来源：原始评论 CSV 聚合。
+
+4) reviews_app_stats.csv
+   - 按游戏汇总的全局评论统计：总评论数、总体好评率、首末评论时间等。
+   - 用于样本筛选与数据完整性检查。
+
+5) keep_app_ids.csv
+   - 通过评论数/时间跨度/有效周数筛选后的游戏 ID 列表。
+
+6) dataset_weekly.csv
+   - 筛选后的周级基础序列，含 H_t=log(1+review_count)、P_t=positive_ratio 等。
+   - 作为特征合并的基础输入。
+
+7) sent_weekly_features.csv
+   - 周级情绪特征（VADER）：sent_mean、sent_std、neg_ratio。
+
+8) dataset_weekly_with_features.csv
+   - 合并周统计 + 情绪 + 元数据（无主题），并过滤无效行后的最终建模输入表。
+
+9) ablation_results.csv
+   - 回归消融结果（热度/口碑预测）：“h_only / h_sent / full_no_topic” + LSTM/Transformer 的 loss、MAE 等。
+
+10) decline_ablation_results.csv
+    - 衰退分类消融结果（F1/AUC 等），同样按“h_only / h_sent / full_no_topic”+ LSTM/Transformer。
+
+11) step_eval_lstm.csv / step_eval_transformer.csv
+    - 分步误差（t+1…t+4 及均值）的 MAE/RMSE/损失，便于 1-step 与 K-step 对比。
+
+12) figures 目录（运行可视化脚本生成）
+    - trend_heat_popularity.png：热度/口碑趋势（示例游戏）。
+    - trend_sentiment.png：情绪趋势（示例游戏）。
+    - attention_heatmap.png：Transformer 注意力热力图（示例游戏）。
